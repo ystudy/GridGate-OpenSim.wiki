@@ -459,7 +459,7 @@ On PowerShell, set the variable with `$env:RAPIER_TEST_THREADS = '2'` first. On 
 
 ### On the VM only: benches (never committed)
 
-The benches ran on the Debian 12 test VM (2 vCPU, 1.9 GB) in an isolated copy of OpenSim with its own database. The bench scripts, OARs and the frame logger patch stayed on the VM, apart from the first standalone Rust bench, which is in `docs/superpowers/specs/rapier-bench/`. The method:
+The benches ran on the Debian 12 test VM (2 vCPU, 1.9 GB) in an isolated copy of OpenSim with its own database. The bench scripts, OARs, the frame logger patch and the first standalone Rust bench (`rbench`) all stayed on the VM. The method:
 
 - **Scenes:** pile-100/500/1000/2000, kick-100/500/1000/2000, cars-20/50, rays-100/1000, npcs-10/25/50, and DragonFyre + pile-500.
 - **Frame logger:** a bench-only patch in `Scene.Update` records physics ms per frame. It is the same for both engines.
